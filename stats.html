@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Planner - Statistics</title>
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="tasks.html">Tasks</a>
+        <a href="stats.html">Stats</a>
+        <a href="about.html">About</a>
+    </div>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</nav>
+
+<div class="container">
+    <h2>Statistics <i class="fa-solid fa-chart-simple"></i></h2>
+
+    <div class="progress-section">
+    <p id="progress-text">You have completed 0% of your tasks</p>
+    <div class="bar-container">
+        <div id="progressBar" class="bar-fill"></div>
+    </div>
+</div>
+
+    <div class="stats-info">
+        <p>Total Tasks: <span id="total">0</span></p>
+        <p>Completed: <span id="done">0</span></p>
+        <p>Remaining: <span id="pending">0</span></p>
+    </div>
+</div>
+
+<footer class="main-footer">
+    <div class="footer-content">
+        <p>Created by Team 2026 @</p>
+    </div>
+   
+    <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+</footer>
+
+<script src="JS/script.js"></script>
+</body>
+</html>

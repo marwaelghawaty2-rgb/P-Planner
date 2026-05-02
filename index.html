@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Planner - Home</title>
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="tasks.html">Tasks</a>
+        <a href="stats.html">Stats</a>
+        <a href="about.html">About</a>
+    </div>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</nav>
+
+<div class="container">
+    <h1>Welcome to Pink Planner <i class="fa-solid fa-ribbon"></i></h1>
+    <h2 id="welcome"></h2>
+    <p><strong>Organize your life in a cute way</strong></p>
+    <button class="main-btn" onclick="location.href='tasks.html'">Start Planning</button>
+</div>
+
+<footer class="main-footer">
+    <div class="footer-content">
+        <p>Created by Team 2026 @</p>
+    </div>
+    <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+</footer>
+
+<script src="JS/script.js"></script>
+
+</body>
+</html>
